@@ -34,5 +34,7 @@
 #define chungus union
 #define nonut unsigned
 #define schizo volatile
+#define alpha main
+#define delulu std::cin
 
 #endif
